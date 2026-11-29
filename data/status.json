@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-28T19:55:13.306Z",
+  "last_updated": "2026-11-29T01:03:46.187Z",
   "overall_status": {
     "status": "down",
     "message": "Critical services down: WIBA Platform, WIBA Web Interface, vLLM Service, Database"
@@ -14,9 +14,9 @@
       "critical": true,
       "category": "core",
       "status": "down",
-      "response_time": "19784ms",
+      "response_time": "19404ms",
       "message": "HTTP 522 error",
-      "last_checked": "2026-11-28T19:54:25.060Z",
+      "last_checked": "2026-11-29T01:02:57.666Z",
       "error": "Request failed with status code 522"
     },
     {
@@ -28,9 +28,9 @@
       "critical": true,
       "category": "core",
       "status": "down",
-      "response_time": "15012ms",
+      "response_time": "15014ms",
       "message": "Service unreachable",
-      "last_checked": "2026-11-28T19:54:20.318Z",
+      "last_checked": "2026-11-29T01:02:53.306Z",
       "error": "timeout of 15000ms exceeded"
     },
     {
@@ -43,9 +43,9 @@
       "category": "ai",
       "healthCheck": "vllm_models",
       "status": "down",
-      "response_time": "19524ms",
+      "response_time": "19371ms",
       "message": "HTTP 522 error",
-      "last_checked": "2026-11-28T19:54:24.832Z",
+      "last_checked": "2026-11-29T01:02:57.665Z",
       "error": "Request failed with status code 522"
     },
     {
@@ -58,9 +58,9 @@
       "category": "storage",
       "healthCheck": "database_status",
       "status": "down",
-      "response_time": "10025ms",
+      "response_time": "10023ms",
       "message": "Service unreachable",
-      "last_checked": "2026-11-28T19:54:37.087Z",
+      "last_checked": "2026-11-29T01:03:09.691Z",
       "error": "timeout of 10000ms exceeded"
     },
     {
@@ -75,9 +75,9 @@
       "critical": false,
       "category": "api",
       "status": "down",
-      "response_time": "19498ms",
+      "response_time": "19706ms",
       "message": "HTTP 522 error",
-      "last_checked": "2026-11-28T19:54:46.563Z",
+      "last_checked": "2026-11-29T01:03:19.377Z",
       "error": "Request failed with status code 522"
     },
     {
@@ -92,9 +92,9 @@
       "critical": false,
       "category": "api",
       "status": "down",
-      "response_time": "19481ms",
+      "response_time": "19478ms",
       "message": "HTTP 522 error",
-      "last_checked": "2026-11-28T19:54:46.564Z",
+      "last_checked": "2026-11-29T01:03:19.166Z",
       "error": "Request failed with status code 522"
     },
     {
@@ -109,9 +109,9 @@
       "critical": false,
       "category": "api",
       "status": "down",
-      "response_time": "19736ms",
+      "response_time": "19804ms",
       "message": "HTTP 522 error",
-      "last_checked": "2026-11-28T19:55:08.302Z",
+      "last_checked": "2026-11-29T01:03:41.183Z",
       "error": "Request failed with status code 522"
     },
     {
@@ -122,15 +122,15 @@
       "critical": false,
       "category": "monitoring",
       "status": "down",
-      "response_time": "10005ms",
+      "response_time": "10012ms",
       "message": "Service unreachable",
-      "last_checked": "2026-11-28T19:54:58.573Z",
+      "last_checked": "2026-11-29T01:03:31.393Z",
       "error": "timeout of 10000ms exceeded"
     }
   ],
   "metrics": {
     "total_uptime": "0.0%",
-    "avg_response_time": "16633ms",
+    "avg_response_time": "16602ms",
     "total_deployments": "0",
     "success_rate": "100%",
     "active_services": "0",
@@ -170,7 +170,7 @@
     "environment": "production",
     "region": "self-hosted",
     "monitoring_interval": "5m",
-    "monitor_version": "46183538645",
+    "monitor_version": "46209283662",
     "deployment_urls": {
       "primary": "https://status.wiba.dev",
       "backup": "https://wiba-org.github.io/wiba-status"
